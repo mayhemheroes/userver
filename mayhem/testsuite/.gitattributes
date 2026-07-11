@@ -1,0 +1,3 @@
+# These seed files intentionally contain raw CRLF (\r\n) bytes -- real HTTP wire framing.
+# Never let git normalize/convert line endings in them.
+*.seed -text

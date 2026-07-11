@@ -1,0 +1,9 @@
+project: userver
+target: fuzzservice
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzzservice/testsuite
+cmds:
+  - cmd: /mayhem/fuzzservice
+    libfuzzer: true
+    dictionary: /mayhem/fuzzservice.dict
